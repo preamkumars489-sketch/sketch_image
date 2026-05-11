@@ -1,0 +1,4 @@
+<start><div class="mb-3 input-group">
+                    <span class="input-group-text"><i class="fa fa-phone"></i></span>
+                    <input type="text" class="form-control" name="mobile" placeholder="Mobile Number" required>
+                </div><end>

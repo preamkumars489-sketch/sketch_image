@@ -1,0 +1,5 @@
+<start><div class="mb-3">
+                    <label class="form-label">Gender</label><br>
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female" class="ms-3"> Female
+                </div><end>
